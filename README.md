@@ -6,7 +6,8 @@
 
 - 🤖 Interested in **Robotics**, **Computer Vision**, **IoT**, and **Rust**
 - 🚀 Creating edge computing devices based on Nvidia Jetson / Embedded Linux, as well as minimal, real-time embedded systems based on microcontrollers like STM32 / Nordic nRF.
-- 📡 Exploring use of cameras, 2D ToF sensors, GNSS and IMU for solving real world problems 
+- 📡 Exploring use of cameras, 2D ToF sensors, GNSS and IMU for solving real world problems
+- 🚗 I have created production software & firmware for cars/automotive, biometric verification, e-bike & e-scooter IoT, drones, computer vision for manufacturing, and low-latency firmware for consumer products like remotes, gaming mice & keyboards.
 
 ## Links
 
